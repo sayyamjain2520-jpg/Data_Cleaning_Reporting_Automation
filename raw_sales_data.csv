@@ -1,0 +1,26 @@
+OrderID,CustomerName,City,Product,Category,Quantity,Price,OrderDate,Status
+1001,Rahul Sharma,Mumbai,Laptop,Electronics,2,55000,2024-01-05,Delivered
+1002,priya patel,pune,Mobile,electronics,1,18000,2024-01-06,Delivered
+1003,Amit Kumar,Delhi,Headphones,Electronics,,1500,2024-01-07,Pending
+1004,Sneha Singh,Bangalore,Laptop,Electronics,1,,2024-01-08,Delivered
+1005,Rahul Sharma,Mumbai,Laptop,Electronics,2,55000,2024-01-05,Delivered
+1006,Vikram Rao,Chennai,Chair,Furniture,3,2500,2024-01-09,Cancelled
+1007,Anita Desai,MUMBAI,Table,furniture,2,4000,2024-01-10,Delivered
+1008,Karan Mehta,Hyderabad,Mobile,Electronics,1,17500,2024/01/11,Delivered
+1009,,Pune,Mobile,Electronics,2,18000,2024-01-12,Pending
+1010,Neha Joshi,Kolkata,Sofa,Furniture,1,25000,2024-01-13,Delivered
+1011,Rohan Gupta,delhi,Laptop,electronics,1,54000,2024-01-14,Delivered
+1012,Pooja Nair,Bangalore,Headphones,Electronics,4,1400,2024-01-15,Delivered
+1013,Sahil Khan,Chennai,Chair,Furniture,2,2600,2024-01-16,Returned
+1014,Riya Verma,Mumbai,Table,Furniture,,4200,2024-01-17,Delivered
+1015,Amit Kumar,Delhi,Headphones,Electronics,2,1500,2024-01-07,Pending
+1016,Tina Sharma,Pune,Mobile,Electronics,1,18500,2024-01-18,Delivered
+1017,Manish Tiwari,Hyderabad,Sofa,furniture,1,24500,2024-01-19,Delivered
+1018,Divya Iyer,bangalore,Laptop,Electronics,2,56000,2024-01-20,Delivered
+1019,Arjun Reddy,Chennai,Mobile,Electronics,,17800,2024-01-21,Pending
+1020,Kavya Menon,Kolkata,Chair,Furniture,5,2400,2024-01-22,Delivered
+1021,Rahul Sharma,Mumbai,Laptop,Electronics,2,55000,2024-01-05,Delivered
+1022,Suresh Iyer,Pune,Table,Furniture,1,4100,2024-01-23,Delivered
+1023,Megha Rao,Delhi,Sofa,Furniture,1,,2024-01-24,Cancelled
+1024,Naveen Kumar,Bangalore,Mobile,electronics,3,18200,2024-01-25,Delivered
+1025,Isha Kapoor,Chennai,Headphones,Electronics,2,1450,2024-01-26,Returned
